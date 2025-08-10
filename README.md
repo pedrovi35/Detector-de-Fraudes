@@ -1,6 +1,4 @@
 
-
-```markdown
 # 🛡️ Detecção de Fraudes
 
 Este projeto implementa um modelo de **Machine Learning** para detectar transações fraudulentas usando redes neurais artificiais (MLP - Multi-Layer Perceptron).  
